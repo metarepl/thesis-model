@@ -1426,7 +1426,6 @@ def show_std_T_confusionMatrix(predicted_labels_test,
         print(f"found: n: {len(class_labels)} class labels: {class_labels} ")
         class_names = class_labels
 
-
     fig = plt.figure(figsize=(20, 20))
 
     plt.subplot(1, 2, 1)
@@ -2434,29 +2433,26 @@ def redirect_AT_TSAI():
 # USER
 # done redirect_AT_TSAI()
 
-
-# &&& vvv
-# get curves &&&
-
 ######### ** Validate
 # quantify prediction
+# &&& opened here vvv?
 
 # USER
 # regression
-testset_predict_validate(trait_name='HEIGHT-CM', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
-testset_predict_validate(trait_name='AREA', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
-testset_predict_validate(trait_name='DENSITY', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
-testset_predict_validate(trait_name='DIAMETER', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
-testset_predict_validate(trait_name='SBLOTCH-LMH', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
-testset_predict_validate(trait_name='SBLOTCH-RATING', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
-testset_predict_validate(trait_name='STEM-WEIGHT', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
-testset_predict_validate(trait_name='WEIGHT', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='HEIGHT-CM', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='AREA', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='DENSITY', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='DIAMETER', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='SBLOTCH-LMH', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='SBLOTCH-RATING', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='STEM-WEIGHT', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='WEIGHT', area_name='study-area', objective='regression', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
 # multiclass
-testset_predict_validate(trait_name='BARLEY-WHEAT', area_name='study-area', objective='multiclass', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
-testset_predict_validate(trait_name='HULLED', area_name='study-area', objective='multiclass', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
-testset_predict_validate(trait_name='ROWS', area_name='study-area', objective='multiclass', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
-testset_predict_validate(trait_name='SBLOTCH-LMH', area_name='study-area', objective='multiclass', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
-testset_predict_validate(trait_name='SBLOTCH-RATING', area_name='study-area', objective='multiclass', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='BARLEY-WHEAT', area_name='study-area', objective='multiclass', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='HULLED', area_name='study-area', objective='multiclass', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='ROWS', area_name='study-area', objective='multiclass', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='SBLOTCH-LMH', area_name='study-area', objective='multiclass', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
+# done testset_predict_validate(trait_name='SBLOTCH-RATING', area_name='study-area', objective='multiclass', model_type='TSAI', testset_name='holdout', class_names=['black','white'])
 
 ######### ** Predict
 
@@ -2479,19 +2475,20 @@ def ask_PredictPatches_TSAI():
     proceed = input("Do you want to proceed? (y/n): ").lower().strip() == 'y'
     if proceed:
         traits_reg = [
-            'HEIGHT-CM',
-            'AREA',
-            'DENSITY',
-            'DIAMETER',
-            'SBLOTCH-LMH',
-            'SBLOTCH-RATING',
-            'STEM-WEIGHT',
-            'WEIGHT',
+            # 'HEIGHT-CM',
+            # 'AREA',
+            # 'DENSITY',
+            # 'DIAMETER',
+            # 'SBLOTCH-LMH',
+            # 'SBLOTCH-RATING',
+            # 'STEM-WEIGHT',
+            # 'WEIGHT',
         ]
 
         traits_cat = [
-            'BARLEY-WHEAT',
-            'HULLED',
+            # 'BARLEY-WHEAT',
+            # 'HULLED',
+            # &&& ? vvv
             'ROWS',
             'SBLOTCH-LMH',
             'SBLOTCH-RATING',
